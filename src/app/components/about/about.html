@@ -1,0 +1,30 @@
+<section id="about" class="section">
+    <div class="container">
+        <h2 class="section-title text-gradient">Sobre Mim</h2>
+
+        <div class="content glass-panel">
+            <p class="bio">
+                Sou um <strong>Analista de Sistemas</strong> com quatro anos de experiência em desenvolvimento
+                full-stack,
+                com domínio de <strong>Angular</strong>, <strong>C# (.NET Core)</strong>, <strong>Node.js</strong> e
+                <strong>MSSQL</strong>.
+                Atualmente graduando em Engenharia da Computação pela Univesp.
+            </p>
+            <p class="bio">
+                Possuo forte atuação na criação de interfaces de usuário (UI/UX) e integrações complexas de back-end.
+                Focado em inovação tecnológica e alinhamento estratégico, utilizo minha fluência em inglês e expertise
+                técnica
+                para entregar soluções que otimizam a performance de dados e a experiência do usuário final.
+            </p>
+
+            <div class="skills-grid">
+                <div class="skill-category" *ngFor="let category of skills">
+                    <h3>{{ category.name }}</h3>
+                    <div class="tags">
+                        <span class="tag" *ngFor="let tech of category.techs">{{ tech }}</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>

@@ -1,0 +1,19 @@
+<section id="experience" class="section">
+    <div class="container">
+        <h2 class="section-title text-gradient">Experiência Profissional</h2>
+
+        <div class="timeline">
+            <div class="timeline-item glass-panel" *ngFor="let job of jobs">
+                <div class="date">{{ job.period }}</div>
+                <div class="job-content">
+                    <h3 class="company">{{ job.company }}</h3>
+                    <h4 class="role">{{ job.role }}</h4>
+                    <p class="summary" *ngIf="job.summary">{{ job.summary }}</p>
+                    <ul class="activities">
+                        <li *ngFor="let activity of job.activities">{{ activity }}</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>

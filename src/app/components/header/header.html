@@ -1,0 +1,21 @@
+<header [class.scrolled]="isScrolled">
+    <div class="container header-content">
+        <a href="#" class="logo">V<span class="highlight">.</span></a>
+
+        <nav [class.active]="isMenuOpen">
+            <ul>
+                <li><a href="#hero" (click)="closeMenu()">Início</a></li>
+                <li><a href="#about" (click)="closeMenu()">Sobre</a></li>
+                <li><a href="#experience" (click)="closeMenu()">Experiência</a></li>
+                <li><a href="#education" (click)="closeMenu()">Formação</a></li>
+                <li><a href="#contact" (click)="closeMenu()">Contato</a></li>
+            </ul>
+        </nav>
+
+        <button class="mobile-toggle" (click)="toggleMenu()">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </button>
+    </div>
+</header>

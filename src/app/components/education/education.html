@@ -1,0 +1,13 @@
+<section id="education" class="section">
+    <div class="container">
+        <h2 class="section-title text-gradient">Formação Acadêmica</h2>
+
+        <div class="cards-grid">
+            <div class="education-card glass-panel" *ngFor="let item of education">
+                <h3 class="course">{{ item.course }}</h3>
+                <p class="institution">{{ item.institution }}</p>
+                <p class="year">{{ item.year }}</p>
+            </div>
+        </div>
+    </div>
+</section>

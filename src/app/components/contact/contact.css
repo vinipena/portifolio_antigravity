@@ -1,0 +1,50 @@
+.section-title {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+.text-center {
+    text-align: center;
+}
+
+.subtitle {
+    color: var(--color-text-muted);
+    margin-bottom: 3rem;
+    font-size: 1.1rem;
+}
+
+.contact-cards {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    flex-wrap: wrap;
+}
+
+.contact-card {
+    padding: 2rem;
+    min-width: 250px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    transition: transform 0.3s ease;
+    cursor: pointer;
+}
+
+.contact-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--color-primary);
+}
+
+.icon {
+    font-size: 2rem;
+}
+
+h3 {
+    margin: 0;
+    color: var(--color-text);
+}
+
+p {
+    color: var(--color-text-muted);
+}
