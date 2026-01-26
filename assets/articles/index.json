@@ -1,0 +1,13 @@
+[
+  {
+    "slug": "welcome",
+    "title": "Welcome to My Portfolio",
+    "date": "2024-05-20T00:00:00.000Z",
+    "description": "This is the first article on my new portfolio website.",
+    "tags": [
+      "portfolio",
+      "angular",
+      "web development"
+    ]
+  }
+]
